@@ -1,0 +1,56 @@
+
+> nextjs_tailwind_shadcn_ts@0.2.0 dev
+> next dev -p 3000
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.31.141:3000
+- Environments: .env
+✓ Ready in 360ms
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+
+ GET / 200 in 755ms (next.js: 218ms, application-code: 537ms)
+ GET /api/auth/session 200 in 1011ms (next.js: 981ms, application-code: 30ms)
+ GET / 200 in 21ms (next.js: 9ms, application-code: 12ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`slug`, `main`.`Product`.`name`, `main`.`Product`.`tagline`, `main`.`Product`.`description`, `main`.`Product`.`category`, `main`.`Product`.`tag`, `main`.`Product`.`priceCents`, `main`.`Product`.`compareAtCents`, `main`.`Product`.`currency`, `main`.`Product`.`stock`, `main`.`Product`.`images`, `main`.`Product`.`features`, `main`.`Product`.`colorClass`, `main`.`Product`.`accentClass`, `main`.`Product`.`rating`, `main`.`Product`.`reviewCount`, `main`.`Product`.`isActive`, `main`.`Product`.`featured`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`featured` DESC, `main`.`Product`.`createdAt` ASC LIMIT ? OFFSET ?
+ GET /shop 200 in 97ms (next.js: 40ms, application-code: 56ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior (file://D:/revamp pawsync/v3 pawsynx/project/.next/dev/static/chunks/node_modules_next_dist_1ybzpk2._.js:2477:13)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`slug`, `main`.`Product`.`name`, `main`.`Product`.`tagline`, `main`.`Product`.`description`, `main`.`Product`.`category`, `main`.`Product`.`tag`, `main`.`Product`.`priceCents`, `main`.`Product`.`compareAtCents`, `main`.`Product`.`currency`, `main`.`Product`.`stock`, `main`.`Product`.`images`, `main`.`Product`.`features`, `main`.`Product`.`colorClass`, `main`.`Product`.`accentClass`, `main`.`Product`.`rating`, `main`.`Product`.`reviewCount`, `main`.`Product`.`isActive`, `main`.`Product`.`featured`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`slug` IN (?,?) LIMIT ? OFFSET ?
+ GET /shop/smart-gps-collar 200 in 466ms (next.js: 412ms, application-code: 54ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`slug`, `main`.`Product`.`name`, `main`.`Product`.`tagline`, `main`.`Product`.`description`, `main`.`Product`.`category`, `main`.`Product`.`tag`, `main`.`Product`.`priceCents`, `main`.`Product`.`compareAtCents`, `main`.`Product`.`currency`, `main`.`Product`.`stock`, `main`.`Product`.`images`, `main`.`Product`.`features`, `main`.`Product`.`colorClass`, `main`.`Product`.`accentClass`, `main`.`Product`.`rating`, `main`.`Product`.`reviewCount`, `main`.`Product`.`isActive`, `main`.`Product`.`featured`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`featured` DESC, `main`.`Product`.`createdAt` ASC LIMIT ? OFFSET ?
+ GET /shop 200 in 41ms (next.js: 6ms, application-code: 35ms)
+ GET /login 200 in 67ms (next.js: 41ms, application-code: 26ms)
+ GET /register 200 in 51ms (next.js: 35ms, application-code: 16ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`name`, `main`.`User`.`password`, `main`.`User`.`role`, `main`.`User`.`createdAt`, `main`.`User`.`updatedAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+prisma:query INSERT INTO `main`.`User` (`id`, `email`, `name`, `password`, `role`, `createdAt`, `updatedAt`) VALUES (?,?,?,?,?,?,?) RETURNING `id` AS `id`, `email` AS `email`, `name` AS `name`, `password` AS `password`, `role` AS `role`, `createdAt` AS `createdAt`, `updatedAt` AS `updatedAt`
+ POST /api/register 201 in 338ms (next.js: 218ms, application-code: 120ms)
+ GET /api/auth/providers 200 in 35ms (next.js: 15ms, application-code: 21ms)
+ GET /api/auth/csrf 200 in 28ms (next.js: 1866µs, application-code: 26ms)
+prisma:query SELECT `main`.`User`.`id`, `main`.`User`.`email`, `main`.`User`.`name`, `main`.`User`.`password`, `main`.`User`.`role`, `main`.`User`.`createdAt`, `main`.`User`.`updatedAt` FROM `main`.`User` WHERE (`main`.`User`.`email` = ? AND 1=1) LIMIT ? OFFSET ?
+ POST /api/auth/callback/credentials 200 in 96ms (next.js: 1951µs, application-code: 94ms)
+ GET /api/auth/session 200 in 12ms (next.js: 2ms, application-code: 9ms)
+prisma:query SELECT `main`.`Order`.`id`, `main`.`Order`.`orderNumber`, `main`.`Order`.`userId`, `main`.`Order`.`email`, `main`.`Order`.`status`, `main`.`Order`.`fullName`, `main`.`Order`.`address1`, `main`.`Order`.`address2`, `main`.`Order`.`city`, `main`.`Order`.`state`, `main`.`Order`.`postalCode`, `main`.`Order`.`country`, `main`.`Order`.`phone`, `main`.`Order`.`subtotalCents`, `main`.`Order`.`shippingCents`, `main`.`Order`.`taxCents`, `main`.`Order`.`totalCents`, `main`.`Order`.`currency`, `main`.`Order`.`paymentMethod`, `main`.`Order`.`paidAt`, `main`.`Order`.`createdAt`, `main`.`Order`.`updatedAt` FROM `main`.`Order` WHERE `main`.`Order`.`userId` = ? ORDER BY `main`.`Order`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /account 200 in 984ms (next.js: 850ms, proxy.ts: 65ms, application-code: 70ms)
+prisma:query SELECT `main`.`Order`.`id`, `main`.`Order`.`orderNumber`, `main`.`Order`.`userId`, `main`.`Order`.`email`, `main`.`Order`.`status`, `main`.`Order`.`fullName`, `main`.`Order`.`address1`, `main`.`Order`.`address2`, `main`.`Order`.`city`, `main`.`Order`.`state`, `main`.`Order`.`postalCode`, `main`.`Order`.`country`, `main`.`Order`.`phone`, `main`.`Order`.`subtotalCents`, `main`.`Order`.`shippingCents`, `main`.`Order`.`taxCents`, `main`.`Order`.`totalCents`, `main`.`Order`.`currency`, `main`.`Order`.`paymentMethod`, `main`.`Order`.`paidAt`, `main`.`Order`.`createdAt`, `main`.`Order`.`updatedAt` FROM `main`.`Order` WHERE `main`.`Order`.`userId` = ? ORDER BY `main`.`Order`.`createdAt` DESC LIMIT ? OFFSET ?
+ GET /account 200 in 53ms (next.js: 5ms, proxy.ts: 6ms, application-code: 41ms)
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`slug`, `main`.`Product`.`name`, `main`.`Product`.`tagline`, `main`.`Product`.`description`, `main`.`Product`.`category`, `main`.`Product`.`tag`, `main`.`Product`.`priceCents`, `main`.`Product`.`compareAtCents`, `main`.`Product`.`currency`, `main`.`Product`.`stock`, `main`.`Product`.`images`, `main`.`Product`.`features`, `main`.`Product`.`colorClass`, `main`.`Product`.`accentClass`, `main`.`Product`.`rating`, `main`.`Product`.`reviewCount`, `main`.`Product`.`isActive`, `main`.`Product`.`featured`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`featured` DESC, `main`.`Product`.`createdAt` ASC LIMIT ? OFFSET ?
+ GET /shop 200 in 44ms (next.js: 13ms, application-code: 31ms)
+ GET / 200 in 35ms (next.js: 3ms, application-code: 32ms)
+ GET /api/auth/session 200 in 48ms (next.js: 11ms, application-code: 37ms)
+ GET / 200 in 13ms (next.js: 3ms, application-code: 10ms)
+ GET / 200 in 13ms (next.js: 3ms, application-code: 10ms)
+ GET / 200 in 30ms (next.js: 2ms, application-code: 28ms)
+ GET / 200 in 12ms (next.js: 5ms, application-code: 7ms)
+ GET / 200 in 32ms (next.js: 5ms, application-code: 28ms)
+ GET / 200 in 12ms (next.js: 3ms, application-code: 9ms)
+ GET / 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET / 200 in 12ms (next.js: 3ms, application-code: 9ms)
+prisma:query SELECT 1
+prisma:query SELECT `main`.`Product`.`id`, `main`.`Product`.`slug`, `main`.`Product`.`name`, `main`.`Product`.`tagline`, `main`.`Product`.`description`, `main`.`Product`.`category`, `main`.`Product`.`tag`, `main`.`Product`.`priceCents`, `main`.`Product`.`compareAtCents`, `main`.`Product`.`currency`, `main`.`Product`.`stock`, `main`.`Product`.`images`, `main`.`Product`.`features`, `main`.`Product`.`colorClass`, `main`.`Product`.`accentClass`, `main`.`Product`.`rating`, `main`.`Product`.`reviewCount`, `main`.`Product`.`isActive`, `main`.`Product`.`featured`, `main`.`Product`.`createdAt`, `main`.`Product`.`updatedAt` FROM `main`.`Product` WHERE `main`.`Product`.`isActive` = ? ORDER BY `main`.`Product`.`featured` DESC, `main`.`Product`.`createdAt` ASC LIMIT ? OFFSET ?
+ GET /shop 200 in 35ms (next.js: 3ms, application-code: 33ms)
+ GET / 200 in 29ms (next.js: 6ms, application-code: 23ms)
+ GET /api/auth/csrf 200 in 28ms (next.js: 8ms, application-code: 20ms)
+ POST /api/auth/signout 200 in 14ms (next.js: 2ms, application-code: 11ms)
+ GET / 200 in 323ms (next.js: 4ms, application-code: 319ms)
+ GET /api/auth/session 200 in 21ms (next.js: 2ms, application-code: 19ms)
